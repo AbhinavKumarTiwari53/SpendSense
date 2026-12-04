@@ -1,51 +1,58 @@
-# SpendSense 🪙
+# SpendSense
 
-A premium, full-stack personal finance and ledger application built with the MERN stack. SpendSense helps you track expenses, manage balances across multiple accounts, analyze spending habits, and plan your financial future with a beautiful, modern, and responsive UI.
+SpendSense is a full-stack personal finance and ledger management application. It provides users with a centralized dashboard to track cash flow, manage multi-account balances, log shared expenses, and utilize forward-looking financial planning tools.
 
-## ✨ Features
-- **Dashboard & Analytics:** Real-time insights into your cash flow, income, and expenses.
-- **Ledger & People:** Track who owes you and who you owe, with partial settlement support.
-- **Planning Tools:** EMI stress tests, goal planner, FIRE (Financial Independence, Retire Early) planning, and safe-to-spend metrics.
-- **Premium UI:** Fully responsive dark and light themes with smooth micro-interactions, custom charts, and a sleek sidebar layout.
-- **Secure Auth:** JWT-based authentication for secure user sessions.
+## Features
 
-## 🛠️ Tech Stack
-**Frontend:**
-- React.js (Vite)
-- React Router (Routing)
-- Context API (State Management)
-- Custom CSS / Inline Styling (Premium Dark/Light Theme)
+- **Financial Dashboard:** Real-time overview of total available balance, income, expenses, and cash-flow trends.
+- **Ledger & People:** Manage contacts to track money lent and borrowed, supporting partial settlements and outstanding balances.
+- **Transaction Management:** Quick-add functionality for income and expenses, along with bank statement importing.
+- **Planning Tools:** Built-in calculators for EMI stress testing, goal planning, and FIRE (Financial Independence, Retire Early) projections.
+- **Theme Support:** Fully responsive interface with native support for both light and dark modes.
 
-**Backend:**
-- Node.js & Express.js
-- MongoDB & Mongoose
+## Tech Stack
+
+**Client:**
+- React (Vite)
+- React Router
+- Context API for state management
+
+**Server:**
+- Node.js
+- Express
+- MongoDB / Mongoose
 - JSON Web Tokens (JWT) for authentication
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
-Make sure you have [Node.js](https://nodejs.org/) and [MongoDB](https://www.mongodb.com/) installed on your machine.
+Ensure you have Node.js (v16+) and a MongoDB database (local or Atlas) configured.
 
-### 1. Clone the repository
+### Installation
+
+1. **Clone the repository:**
 git clone https://github.com/AbhinavKumarTiwari53/SpendSense.git
 cd SpendSense
 
-### 2. Setup the Backend (Server)
+2. **Backend Setup:**
 cd server
 npm install
-Create a .env file in the server directory and add your MongoDB URI and JWT Secret:
+
+Create a .env file in the server directory:
 MONGO_URI=your_mongodb_connection_string
-JWT_SECRET=your_super_secret_key
+JWT_SECRET=your_jwt_secret
 PORT=5000
-Run the backend server:
+
+Start the server:
 npm run dev
 
-### 3. Setup the Frontend (Client)
+3. **Frontend Setup:**
 Open a new terminal window:
 cd client
 npm install
 npm run dev
-The app will be running at http://localhost:5173.
 
-## 📝 License
-This project is for personal use. All rights reserved.
+The application will run at http://localhost:5173.
+
+## License
+This project is intended for personal use and portfolio demonstration.
