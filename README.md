@@ -2,7 +2,7 @@
 
 SpendSense is a full-stack personal finance and ledger management application. It provides users with a centralized dashboard to track cash flow, manage multi-account balances, log shared expenses, and utilize forward-looking financial planning tools.
 
-## Features
+## Features  
 
 - **Financial Dashboard:** Real-time overview of total available balance, income, expenses, and cash-flow trends.
 - **Ledger & People:** Manage contacts to track money lent and borrowed, supporting partial settlements and outstanding balances.
